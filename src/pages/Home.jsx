@@ -20,7 +20,7 @@ function Home() {
                                 <img src={Pfp} alt="" />
                             </div>
                             <div className='clr py-3'><h1 className='fw-bolder p-0 m-0 '>Prayag Adhikari</h1></div>
-                            <div className='py-3 '><p className='text-light fw-light fs-5 p-0 m-0 '>A Design enthusiast.</p></div>
+                            <div className='py-3 '><p className='text-light fw-light fs-5 p-0 m-0 '>A Design enthusiast<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', fontSize: 'inherit', textDecoration: 'none' }}>.</a></p></div>
                             <div>
                                 <ul className='d-flex list-unstyled  m-0 p-0 justify-content-evenly gap-4'>
                                     <li><a href="https://www.linkedin.com/in/adhikariprayag/" target='_blank' rel="noopener noreferrer" title="LinkedIn"><i className="ri-linkedin-line"></i></a></li>
@@ -60,7 +60,7 @@ function Home() {
                             </div>
                             <div className="row text-light py-4 py-md-5 g-md-5 g-2 ">
                                 <div className="col-lg-12 fs-1 fw-bold ">
-                                    Hello! I am <span className="clr">Prayag </span>, a design enthusiast.
+                                    Hello! I am <span className="clr">Prayag </span>, a design enthusiast<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', fontSize: 'inherit', textDecoration: 'none' }}>.</a>
                                 </div>
                                 <div className="col-lg-12 fw-light fs-5 py-3 py-md-0">
                                     I am currently a undergraduate student majoring in Computer Science and Business Analytics.
